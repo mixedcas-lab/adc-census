@@ -1,27 +1,27 @@
 {
  "title": "ADC Census",
  "source": "IEEE Xplore API",
- "updated": "2026-10-28",
+ "updated": "2026-11-15",
  "coverage_from": "1997-01",
  "coverage_to": "2026-10",
- "total": 7648,
+ "total": 7670,
  "by_kind": {
-  "ADC": 7129,
-  "DAC": 519
+  "ADC": 7149,
+  "DAC": 521
  },
  "by_venue": {
-  "TCAS-II": 974,
-  "TCAS-I": 1002,
-  "TVLSI": 333,
-  "JSSC": 1665,
+  "TCAS-II": 978,
+  "TCAS-I": 1007,
+  "TVLSI": 337,
+  "JSSC": 1672,
   "VLSI": 579,
   "CICC": 678,
   "ISSCC": 1016,
-  "Access": 344,
+  "Access": 346,
   "SSC-L": 150,
   "A-SSCC": 390,
   "ESSCIRC": 517
  },
  "sweep_done": true,
- "last_run_new": 0
+ "last_run_new": 22
 }
