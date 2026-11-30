@@ -1,13 +1,13 @@
 {
- "updated": "2026-10-31",
+ "updated": "2026-11-30",
  "note": "Shared by all Census sites. Edit by hand. 'fields' picks the Census pages a conference appears on (adc, dac, pll, ldo, pmic, wireline, eda, accel, nand). 'due' is the deadline exactly as published, with its UTC offset; leave it out and set 'est' (YYYY-MM) when the next cycle is not announced. Past deadlines roll over to next year's edition as an estimate automatically. Some entries for architecture/EDA venues were cross-checked against AI Hardware Deadlines by Prof. Donghyeon Han (Chung-Ang University).",
  "conferences": [
   {
    "id": "CICC",
-   "edition": "2027",
+   "edition": "2028",
    "name": "IEEE Custom Integrated Circuits Conference",
-   "venue": "San Diego, USA",
-   "dates": "Apr 18–22, 2027",
+   "venue": "Cambridge, USA",
+   "dates": "Apr 17–21, 2028",
    "fields": [
     "adc",
     "dac",
@@ -18,10 +18,9 @@
     "accel",
     "nand"
    ],
-   "due": "2026-11-16T23:59:00-08:00",
-   "tz": "PST",
-   "note": "firm, no extension",
-   "url": "https://www.ieee-cicc.org/2027-call-for-papers/"
+   "est": "2027-11",
+   "ref": "CICC 2027 deadline: Nov 16, 2026, 23:59 PST",
+   "url": "https://www.ieee-cicc.org/"
   },
   {
    "id": "VLSI",
@@ -59,9 +58,10 @@
     "accel",
     "nand"
    ],
-   "est": "2027-04",
-   "ref": "2026 deadline: Apr 10, 2026 (extended)",
-   "url": "https://www.esserc.org/"
+   "due": "2027-04-02T23:59:00-12:00",
+   "tz": "AoE",
+   "note": "time not published; AoE assumed",
+   "url": "https://www.esserc2027.org/conference"
   },
   {
    "id": "A-SSCC",
@@ -123,8 +123,8 @@
    "id": "ISICAS",
    "edition": "2027",
    "name": "IEEE International Symposium on Integrated Circuits and Systems",
-   "venue": "Athens (tbc)",
-   "dates": "Oct 2027 (tbc)",
+   "venue": "Athens, Greece",
+   "dates": "Oct 25–27, 2027",
    "fields": [
     "adc",
     "dac"
@@ -153,7 +153,7 @@
    "edition": "2027",
    "name": "IEEE Radio Frequency Integrated Circuits Symposium",
    "venue": "San Antonio, USA",
-   "dates": "May 23–26, 2027",
+   "dates": "May 23–25, 2027",
    "fields": [
     "dac",
     "pll"
@@ -180,16 +180,16 @@
   },
   {
    "id": "IFCS-EFTF",
-   "edition": "2027",
+   "edition": "2028",
    "name": "Joint IEEE IFCS and European Frequency and Time Forum",
-   "venue": "Munich, Germany",
-   "dates": "Apr 4–9, 2027",
+   "venue": "TBA",
+   "dates": "Spring 2028",
    "fields": [
     "pll"
    ],
-   "est": "2026-12",
-   "ref": "2026 abstract deadline: Dec 14, 2025",
-   "url": "https://www.eftf.org/next-meeting"
+   "est": "2027-11",
+   "ref": "2027 abstract deadline: Nov 23, 2026 (extended)",
+   "url": "https://eftf-ifcs.org/"
   },
   {
    "id": "APEC",
@@ -210,13 +210,14 @@
    "edition": "2027",
    "name": "IEEE Energy Conversion Congress and Exposition",
    "venue": "Providence, USA",
-   "dates": "Sep 12–17, 2027",
+   "dates": "Sep 12–16, 2027",
    "fields": [
     "pmic"
    ],
-   "est": "2027-02",
-   "ref": "2026 digest deadline: ~Feb 27, 2026",
-   "url": "https://www.ieee-pels.org/conferences/conference-schedule"
+   "due": "2027-02-19T23:59:00-12:00",
+   "tz": "AoE",
+   "note": "digest; time not published; AoE assumed",
+   "url": "https://www.ieee-ecce.org/2027/call-for-papers/"
   },
   {
    "id": "ISPSD",
@@ -227,23 +228,24 @@
    "fields": [
     "pmic"
    ],
-   "due": "2026-12-16T23:59:00-12:00",
-   "tz": "AoE",
-   "note": "4-page paper; time not published; AoE assumed",
-   "url": "https://ispsd2027.com/"
+   "due": "2026-12-16T23:59:00-06:00",
+   "tz": "UTC−6",
+   "note": "4-page full paper",
+   "url": "https://ispsd2027.com/paper-submission/"
   },
   {
    "id": "COMPEL",
    "edition": "2027",
    "name": "IEEE Workshop on Control and Modeling for Power Electronics",
    "venue": "Austin, USA",
-   "dates": "Jun 2027",
+   "dates": "Jun 14–17, 2027",
    "fields": [
     "pmic"
    ],
-   "est": "2027-03",
-   "ref": "2026 digest deadline: Mar 31, 2026",
-   "url": "https://www.ieee-pels.org/conferences/conference-schedule"
+   "due": "2027-02-19T23:59:00-06:00",
+   "tz": "CST",
+   "note": "digest",
+   "url": "https://compel2027.org/"
   },
   {
    "id": "PwrSoC",
@@ -263,8 +265,8 @@
    "id": "OFC",
    "edition": "2028",
    "name": "Optical Fiber Communication Conference",
-   "venue": "TBA",
-   "dates": "Mar 2028",
+   "venue": "Los Angeles, USA",
+   "dates": "Mar 26–30, 2028",
    "fields": [
     "wireline"
    ],
@@ -276,7 +278,7 @@
    "id": "ECOC",
    "edition": "2027",
    "name": "European Conference on Optical Communication",
-   "venue": "Milan (tbc)",
+   "venue": "Milan, Italy",
    "dates": "Oct 10–14, 2027",
    "fields": [
     "wireline"
@@ -326,18 +328,17 @@
   },
   {
    "id": "DAC",
-   "edition": "2027",
+   "edition": "2028",
    "name": "ACM/IEEE Design Automation Conference",
    "venue": "San Jose, USA",
-   "dates": "Jul 11–14, 2027",
+   "dates": "Jun 24–30, 2028",
    "fields": [
     "eda",
     "accel"
    ],
-   "due": "2026-11-18T17:00:00-08:00",
-   "tz": "PST",
-   "note": "abstract Nov 11, 17:00 PST",
-   "url": "https://dac.com/2027/program/research-manuscript-submissions"
+   "est": "2027-11",
+   "ref": "DAC 2027: abstract Nov 11, paper Nov 18, 2026, 17:00 PST",
+   "url": "https://dac.com/"
   },
   {
    "id": "ICCAD",
@@ -408,30 +409,30 @@
   },
   {
    "id": "ISQED",
-   "edition": "2027",
+   "edition": "2028",
    "name": "International Symposium on Quality Electronic Design",
-   "venue": "San Francisco (tbc)",
-   "dates": "Apr 2027",
+   "venue": "TBA",
+   "dates": "2028",
    "fields": [
     "eda"
    ],
-   "due": "2026-11-17T23:59:00-08:00",
-   "tz": "PST",
-   "note": "final (extended) submission deadline",
+   "est": "2027-11",
+   "ref": "ISQED 2027 deadline: Nov 17, 2026 (extended)",
    "url": "https://isqed.org/English/Conference/Call_for_Papers.html"
   },
   {
    "id": "SMACD",
    "edition": "2027",
    "name": "Int'l Conf. on Synthesis, Modeling, Analysis and Simulation Methods for Circuit Design",
-   "venue": "TBA",
-   "dates": "Jun/Jul 2027",
+   "venue": "Seville, Spain",
+   "dates": "Jun 14–17, 2027",
    "fields": [
     "eda"
    ],
-   "est": "2027-03",
-   "ref": "2026 deadline: Mar 27, 2026 (extended)",
-   "url": "https://smacd-conference.org/"
+   "due": "2027-02-19T23:59:00-12:00",
+   "tz": "AoE",
+   "note": "time not published; AoE assumed",
+   "url": "https://smacd-conference.org/authors/call-for-papers"
   },
   {
    "id": "LAD",
@@ -461,17 +462,16 @@
   },
   {
    "id": "ISCA",
-   "edition": "2027",
+   "edition": "2028",
    "name": "ACM/IEEE International Symposium on Computer Architecture",
-   "venue": "Atlanta, USA",
-   "dates": "Jun 5–9, 2027",
+   "venue": "TBA",
+   "dates": "Jun 2028",
    "fields": [
     "accel"
    ],
-   "due": "2026-11-16T23:59:00-12:00",
-   "tz": "AoE",
-   "note": "abstract Nov 9 AoE",
-   "url": "https://iscaconf.org/isca2027/submit/callforpapers.php"
+   "est": "2027-11",
+   "ref": "ISCA 2027: abstract Nov 9, paper Nov 16, 2026 AoE",
+   "url": "https://iscaconf.org/"
   },
   {
    "id": "MICRO",
@@ -534,9 +534,10 @@
    "fields": [
     "accel"
    ],
-   "est": "2027-04",
-   "ref": "2026 deadline: Apr 5, 2026",
-   "url": "https://ieee-cas.org/event/conference/2027-ieee-9th-international-conference-artificial-intelligence-circuits-and"
+   "due": "2027-04-13T23:59:00-12:00",
+   "tz": "AoE",
+   "note": "time not published; AoE assumed",
+   "url": "https://2027.ieee-aicas.org/"
   },
   {
    "id": "Hot Chips",
@@ -587,16 +588,17 @@
    "fields": [
     "nand"
    ],
-   "est": "2027-02",
-   "ref": "IMW 2026 deadline: Feb 1, 2026",
-   "url": "https://ewh.ieee.org/soc/eds/imw"
+   "due": "2027-02-01T23:59:00-12:00",
+   "tz": "AoE",
+   "note": "time not published; AoE assumed",
+   "url": "https://ewh.ieee.org/soc/eds/imw/Documents/2027/imw2027_Call_for_Papers.pdf"
   },
   {
    "id": "IEDM",
    "edition": "2027",
    "name": "IEEE International Electron Devices Meeting",
    "venue": "San Francisco, USA",
-   "dates": "Dec 2027",
+   "dates": "Dec 4–8, 2027",
    "fields": [
     "nand"
    ],
@@ -608,8 +610,8 @@
    "id": "IRPS",
    "edition": "2028",
    "name": "IEEE International Reliability Physics Symposium",
-   "venue": "TBA",
-   "dates": "Spring 2028",
+   "venue": "Long Beach, USA",
+   "dates": "Apr 23–27, 2028",
    "fields": [
     "nand"
    ],
